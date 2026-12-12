@@ -23,10 +23,10 @@ bin/
 
 # fabric
 
-.fabric/
 mods/
 run/
 logs/
+.fabric/
 
 # local AI/tooling resources
 
